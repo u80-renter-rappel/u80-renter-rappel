@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" width="1200" height="360" role="img" aria-label="Shiori · 栞 — Folio &amp; Lantern Press">
+  <defs>
+    <linearGradient id="nightSky" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#141822" />
+      <stop offset="55%" stop-color="#1B212E" />
+      <stop offset="100%" stop-color="#232836" />
+    </linearGradient>
+    <radialGradient id="amberHalo" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#E5B869" stop-opacity="0.34" />
+      <stop offset="100%" stop-color="#E5B869" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+
+  <rect width="1200" height="360" fill="url(#nightSky)" />
+
+  <!-- Ruled manuscript border & Zhu-si-lan threads -->
+  <g stroke="#D8A85A" stroke-opacity="0.28" fill="none">
+    <rect x="28" y="24" width="1144" height="312" stroke-width="1.4" />
+    <rect x="36" y="32" width="1128" height="296" stroke-opacity="0.16" stroke-width="1" />
+    <line x1="120" y1="32" x2="120" y2="328" stroke-opacity="0.12" />
+    <line x1="210" y1="32" x2="210" y2="328" stroke-opacity="0.12" />
+    <line x1="990" y1="32" x2="990" y2="328" stroke-opacity="0.12" />
+    <line x1="1080" y1="32" x2="1080" y2="328" stroke-opacity="0.12" />
+  </g>
+
+  <!-- Subtle stars -->
+  <g fill="#F3DFB8" opacity="0.65">
+    <circle cx="156" cy="84" r="1.4" />
+    <circle cx="288" cy="64" r="1.8" />
+    <circle cx="940" cy="78" r="1.5" />
+    <circle cx="1032" cy="118" r="1.2" />
+    <circle cx="842" cy="54" r="1.3" />
+  </g>
+
+  <!-- Warm brass lantern glow behind emblem -->
+  <circle cx="215" cy="182" r="145" fill="url(#amberHalo)" />
+
+  <!-- Drifting golden ginkgo leaves -->
+  <g fill="#D8A85A" fill-opacity="0.78" stroke="#F4DFB6" stroke-width="1">
+    <g transform="translate(215, 130)">
+      <animateTransform attributeName="transform" type="translate" values="215,130; 215,123; 215,130" dur="6s" repeatCount="indefinite" />
+      <path d="M0 36 C-28 18 -38 -6 -12 -6 C-5 -6 -2 4 0 10 C2 4 5 -6 12 -6 C38 -6 28 18 0 36 Z" />
+      <path d="M0 36 L0 58" stroke="#D8A85A" stroke-width="2" />
+    </g>
+    <g transform="translate(950, 110) rotate(22) scale(0.55)" opacity="0.65">
+      <animateTransform attributeName="transform" type="rotate" values="18 950 110; 28 950 110; 18 950 110" dur="7s" repeatCount="indefinite" />
+      <path d="M0 36 C-28 18 -38 -6 -12 -6 C-5 -6 -2 4 0 10 C2 4 5 -6 12 -6 C38 -6 28 18 0 36 Z" />
+    </g>
+  </g>
+
+  <!-- Open Book silhouette -->
+  <g transform="translate(142, 186)" fill="#F5EFE2" fill-opacity="0.09" stroke="#E5C88E" stroke-width="1.8">
+    <path d="M8 22 Q44 6 73 19 L73 62 Q42 48 8 63 Z" />
+    <path d="M138 22 Q102 6 73 19 L73 62 Q104 48 138 63 Z" />
+  </g>
+
+  <!-- Main Heading -->
+  <text x="348" y="142" font-family="Songti SC, Noto Serif SC, Georgia, serif" font-size="48" font-weight="600" fill="#F5EFE2" letter-spacing="4">Shiori · 栞</text>
+  <text x="350" y="188" font-family="Georgia, serif" font-size="21" fill="#D8A85A">Folio &amp; Lantern Press · 纸灯书局</text>
+  <text x="350" y="236" font-family="Songti SC, Noto Serif SC, Georgia, serif" font-size="18" fill="#C9C1B3">在字里行间拾捡人类的温度 · Collecting margin notes &amp; quiet human traces</text>
+  <text x="350" y="276" font-family="SF Mono, Menlo, monospace" font-size="13.5" fill="#8C8577">MARGIN OF PAGE 247 · NOVEMBER 29, 2026</text>
+
+  <!-- Vermilion Stamp Seal -->
+  <g transform="translate(1038, 224)">
+    <rect width="64" height="64" rx="7" fill="#B93B2C" />
+    <rect x="4" y="4" width="56" height="56" rx="4" fill="none" stroke="#FAF4E8" stroke-opacity="0.4" stroke-width="1" />
+    <text x="32" y="42" text-anchor="middle" font-family="Songti SC, Noto Serif SC, Georgia, serif" font-size="34" font-weight="600" fill="#FAF4E8">栞</text>
+  </g>
+</svg>
